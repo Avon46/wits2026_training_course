@@ -1,4 +1,3 @@
-@'
 import type { Order, ShippingAddress, ApiResponse } from '@/types'
 
 const BASE_URL = import.meta.env.VITE_API_BASE_URL ?? 'https://api.example.com'
@@ -14,9 +13,5 @@ export async function createOrder(
   })
   if (!res.ok) return { success: false, data: null, message: res.statusText }
   const data = await res.json()
-  return { success: true, data, message: 'è¨‚å–®å»ºç«‹æˆåŠŸ' }
+  return { success: true, data, message: '­q³æ«Ø¥ß¦¨¥\' }
 }
-'@ | Set-Content src\services\orderApi.ts
-
-git add src\services\orderApi.ts
-git commit -m "feat(api): add order creation API service"
